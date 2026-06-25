@@ -1,0 +1,10 @@
+{
+  "name": "finance-skills",
+  "description": "Personal finance skills for budgeting, expense tracking, investment analysis, and financial planning",
+  "version": "1.0.0",
+  "author": {
+    "name": "himself65"
+  },
+  "homepage": "https://github.com/amacdougall-dev/ems-home",
+  "license": "MIT"
+}
